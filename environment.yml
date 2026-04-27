@@ -1,0 +1,26 @@
+name: foodbio
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - pyarrow
+  - pyyaml
+  - tqdm
+  - joblib
+  - rdkit
+  - hdbscan
+  - matplotlib
+  - seaborn
+  - python-docx
+  - jupyterlab
+  - pip
+  - pip:
+      - openai>=1.0
+      - google-genai>=0.4
+      - pubchempy>=1.0
+      - xgboost>=2.0
+      - lightgbm>=4.0

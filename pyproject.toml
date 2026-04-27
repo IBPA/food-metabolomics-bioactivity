@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "food-metabolomics-bioactivity"
+version = "0.1.0"
+description = "Reproducibility code for food metabolomics bioactivity prioritization."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+include = ["foodbio*"]

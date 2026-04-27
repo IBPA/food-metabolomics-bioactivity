@@ -1,0 +1,801 @@
+foodatlas_id	foodon	category	color	common_name
+e1000	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	alfalfa sprout
+e10000	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	porcini mushroom
+e10005	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	snail
+e10018	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	enoki mushroom
+e1002	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	chicken nugget
+e10029	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	saffron milkcap
+e10035	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	gum arabic
+e10053	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	maitake mushroom
+e10054	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	king oyster mushroom
+e10061	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	pearl oyster mushroom
+e10072	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	south polar fungus
+e10087	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	st. george's mushroom
+e10088	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	gypsy mushroom
+e10093	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	white beech mushroom
+e1010	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	milk fat
+e10101	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	horn of plenty
+e10103	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	trumpet chanterelle
+e10104	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	bearded tooth mushroom
+e10107	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	parasol mushroom
+e1011	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	mustard greens
+e1012	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	navy bean
+e10144	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	seed oil
+e10149	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	mammalian milk protein
+e10220	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	pleoticus muelleri
+e10245	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	milk
+e10246	['other animal']	other animal	(np.float64(0.2065885167903036), np.float64(0.6830921394623206), np.float64(0.5808902102817125), np.float64(1.0))	honey
+e10247	['unclassified']	unclassified	(0.0, 0.0, 0.0)	bread, white, commercially prepared
+e10248	['unclassified']	unclassified	(0.0, 0.0, 0.0)	mustard, prepared, yellow
+e10249	['unclassified']	unclassified	(0.0, 0.0, 0.0)	chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised
+e10250	['unclassified']	unclassified	(0.0, 0.0, 0.0)	sauce, pasta, spaghetti/marinara, ready-to-serve
+e10251	['unclassified']	unclassified	(0.0, 0.0, 0.0)	cookies, oatmeal, soft, with raisins
+e10252	['unclassified']	unclassified	(0.0, 0.0, 0.0)	restaurant, chinese, fried rice, without meat
+e10253	['unclassified']	unclassified	(0.0, 0.0, 0.0)	restaurant, latino, tamale, pork
+e10254	['unclassified']	unclassified	(0.0, 0.0, 0.0)	restaurant, latino, pupusas con frijoles (pupusas, bean)
+e10255	['unclassified']	unclassified	(0.0, 0.0, 0.0)	bread, whole-wheat, commercially prepared
+e10256	['unclassified']	unclassified	(0.0, 0.0, 0.0)	oranges, raw, navels
+e10257	['unclassified']	unclassified	(0.0, 0.0, 0.0)	restaurant, chinese, sweet and sour pork
+e10258	['unclassified']	unclassified	(0.0, 0.0, 0.0)	salt, table, iodized
+e10259	['unclassified']	unclassified	(0.0, 0.0, 0.0)	sauce, salsa, ready-to-serve
+e10260	['unclassified']	unclassified	(0.0, 0.0, 0.0)	sugars, granulated
+e10261	['unclassified']	unclassified	(0.0, 0.0, 0.0)	ketchup, restaurant
+e10262	['unclassified']	unclassified	(0.0, 0.0, 0.0)	oil, corn
+e10263	['unclassified']	unclassified	(0.0, 0.0, 0.0)	flour, spelt, whole grain
+e10264	['unclassified']	unclassified	(0.0, 0.0, 0.0)	potatoes, red, without skin, raw
+e10265	['unclassified']	unclassified	(0.0, 0.0, 0.0)	turkey, ground, 93% lean/ 7% fat, raw
+e10266	['unclassified']	unclassified	(0.0, 0.0, 0.0)	chicken, breast, boneless, skinless, raw
+e10267	['unclassified']	unclassified	(0.0, 0.0, 0.0)	crustaceans, shrimp, farm raised, raw
+e10268	['unclassified']	unclassified	(0.0, 0.0, 0.0)	fish, cod, atlantic, wild caught, raw
+e10269	['unclassified']	unclassified	(0.0, 0.0, 0.0)	crustaceans, crab, blue swimming, lump, pasteurized, refrigerated
+e1027	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	chicken breast
+e10270	['unclassified']	unclassified	(0.0, 0.0, 0.0)	tomato, sauce, canned, with salt added
+e1031	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	turkey meat (ground or minced)
+e1050	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	bean
+e1056	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	kidney bean
+e1068	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	bambara groundnut
+e1073	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	pigeon pea
+e1081	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	chickpea (dried)
+e1085	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	red banana
+e1094	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	banana powder
+e1096	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	turkey carcass (butchered, raw)
+e1099	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	olive oil (extra-virgin)
+e1105	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	lowfat cow milk (1% fat)
+e1122	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	williams pear (raw)
+e1125	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	granny smith apple
+e1129	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	fuji apple
+e1133	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	mourvèdre wine
+e1137	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	okara
+e1144	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	tea seed oil
+e1147	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	black turtle bean
+e1165	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	hazelnut
+e1167	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	asafoetida
+e1168	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	soursop
+e1171	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	kimchi
+e1173	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	kohlrabi leaf
+e1176	['other animal']	other animal	(np.float64(0.2065885167903036), np.float64(0.6830921394623206), np.float64(0.5808902102817125), np.float64(1.0))	game meat
+e1177	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	lemongrass leaf
+e1178	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef sausage
+e1179	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	chia seed
+e1185	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	baby spinach
+e1186	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	butternut squash (raw)
+e1190	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	broccoli sprout
+e1196	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	macadamia nut
+e1198	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	saskatoon berry
+e1199	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	red currant (raw)
+e1202	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	yellow bell pepper (raw)
+e1205	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	orange bell pepper (raw)
+e1211	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	caraway food product
+e1213	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	cumin seed (dried)
+e1216	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	pomelo fruit
+e1220	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	savoy cabbage head (raw)
+e1224	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	tarragon leaf (fresh)
+e1225	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	mugwort leaves and buds
+e1227	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	pear
+e1229	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	saffron food product
+e1230	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	basil food product
+e1234	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	hummus
+e1239	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	robusta coffee (liquid)
+e1240	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	arabica coffee (liquid)
+e1241	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	watercress
+e1249	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	sweet rowanberry
+e1253	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	prickly pear pad
+e1260	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	crowberry food product
+e1263	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	roselle food product
+e1266	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	lovage food product
+e127	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	bovine meat food product
+e1270	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	lychee
+e1272	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	star fruit
+e1277	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	sea-buckthorn food product
+e1278	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	sea buckthorn berry
+e1279	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	barley seed (raw)
+e1280	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	hyssop food product
+e1283	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	mamey apple
+e1284	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	lotus plant food product
+e1287	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	surinam cherry
+e1288	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	opium poppy seed food product
+e1296	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	common wheat kernel
+e1297	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	medlar (raw)
+e1299	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	mulberry (raw)
+e1300	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	bayberry (raw)
+e1309	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	spelt kernel
+e1312	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	almond milk
+e1314	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	scarlet runner bean food product
+e1323	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	guarana food product
+e134	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	maize (corn) food product
+e1340	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	peanut
+e1342	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	miso
+e1343	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	steel cut oats
+e1349	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	poppyseed oil
+e1350	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tomato seed oil
+e1351	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	walnut oil
+e1352	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	apricot kernel oil
+e1353	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	hazelnut oil
+e1359	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	rice bran oil
+e136	['unclassified']	unclassified	(0.0, 0.0, 0.0)	yeast food product
+e1361	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	plum tomato (raw)
+e1378	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	fig
+e138	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	solanaceous root food product
+e1391	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	white grapefruit juice
+e1392	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	turkey sausage
+e1393	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	sunflower seed (shell off, roasted)
+e1394	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	grape tomato (raw)
+e1396	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef tenderloin
+e1397	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef top loin steak
+e1398	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef t-bone steak
+e1399	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef porterhouse steak
+e1410	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	citrus fruit
+e1418	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	brassica food product
+e1419	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cavendish banana (overripe, raw)
+e142	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	citrus fruit food product
+e1420	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	gala apple
+e1421	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	white onion (raw)
+e1423	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	brown rice flour
+e1424	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	glutinous rice
+e1425	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	glutinous rice flour
+e1426	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	white wheat flour (unenriched, unbleached)
+e1427	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	pastry flour
+e1429	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	chicken thigh (skinless, debonned)
+e1437	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	arabica coffee bean
+e1438	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	robusta coffee bean
+e1440	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	common bean
+e1442	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	broccoli floret
+e1443	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	cabbage head
+e1444	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	rapeseed
+e1445	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	carrot root
+e1446	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	cassava
+e1447	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	cauliflower floret
+e1449	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	sugar beet
+e1450	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	sweet cherry
+e1451	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	cowpea
+e1452	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cucumber
+e1453	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	durum wheat kernel
+e1454	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	grape
+e1459	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	lettuce leaf
+e1463	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	maize cob
+e1464	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	oat
+e1466	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	radish
+e1468	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	raspberry
+e1469	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	whole grain rice kernel
+e1470	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	brown rice kernel
+e1476	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	strawberry
+e1477	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	sweet potato
+e1478	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	turnip
+e1480	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	coconut
+e1482	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	jackfruit
+e1484	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	pineapple
+e1485	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	white mushroom
+e1486	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	brown mushroom
+e1487	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	portobello mushroom
+e1488	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	cultivated mushroom
+e1489	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	pioppini mushroom
+e1496	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	salmon
+e1497	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	apricot
+e1499	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cherry
+e1501	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cloudberry
+e1504	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	plum
+e1507	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	pumpkin
+e1508	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	blackberry
+e1509	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tangerine
+e1511	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	black raspberry
+e1512	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	blackeyed pea
+e1513	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	caper
+e1516	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	spinach head
+e1518	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	mustard leaf
+e1521	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	star anise
+e1522	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	collard greens bunch
+e1523	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	collard head
+e1527	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	crisphead lettuce
+e1532	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	red onion (raw)
+e1533	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	red onion
+e1534	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	yellow onion
+e1535	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	white onion
+e1536	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	honeycrisp apple
+e1537	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	pepper
+e1538	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	berry
+e1540	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	almond
+e1544	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	mushroom fruitbody
+e1545	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	chanterelle mushroom
+e1550	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	sour cherry
+e1554	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	mango
+e1555	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	squash
+e1556	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	papaya
+e1557	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	blueberry
+e1558	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	lingonberry
+e1559	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	gooseberry
+e1561	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	hot pepper
+e1562	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	bell pepper
+e1569	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	grapefruit
+e1570	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	mandarin orange
+e1573	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	yellow potato
+e1574	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	white potato
+e1575	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	field pea
+e1578	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	chestnut
+e1589	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	common pear
+e1590	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cantaloupe
+e1592	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	navel orange
+e1594	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	sunflower seed (whole kernel)
+e1595	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	garlic bulb
+e1598	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	nectarine
+e1599	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	light red kidney bean
+e1600	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	dark red kidney bean
+e1607	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	muskmelon
+e1608	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	melon
+e1609	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	honeydew melon
+e1611	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	avocado
+e1613	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	arrowroot
+e1615	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	arugula leaf
+e1616	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	apple flour
+e1617	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	black currant
+e1621	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	black grape
+e1624	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	cocoa bean
+e1625	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	areca nut
+e1626	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	cashew nut
+e1627	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cherimoya fruit
+e1629	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	eggplant
+e1633	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	guava
+e1635	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	chicory head
+e1637	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	java apple
+e166	['other animal']	other animal	(np.float64(0.2065885167903036), np.float64(0.6830921394623206), np.float64(0.5808902102817125), np.float64(1.0))	insect food product
+e1662	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	jujube fruit
+e1663	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	chayote
+e1665	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	clementine
+e1666	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cranberry
+e1667	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	horned melon
+e1669	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	custard apple
+e1670	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	lime
+e1675	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	daikon
+e1681	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	watermelon
+e1682	['unclassified']	unclassified	(0.0, 0.0, 0.0)	tamarind pod
+e1683	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	passion fruit
+e1684	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	mulberry
+e1685	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	longan
+e1686	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	elderberry
+e1687	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	pomegranate
+e1689	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	okra pod
+e1691	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	flaxseed
+e1694	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	kumquat
+e1699	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	pistachio nut
+e170	['unclassified']	unclassified	(0.0, 0.0, 0.0)	algal food product
+e1701	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	parsnip
+e1703	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	finger millet seed
+e1706	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	pecan
+e1713	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	jerusalem artichoke
+e1717	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	pawpaw
+e1718	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	purslane leaf
+e1727	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	rambutan
+e1730	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	persimmon
+e1731	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	quince
+e1735	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	red raspberry
+e1736	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tamarillo
+e1740	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	rye kernel
+e1744	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	vanilla bean
+e1750	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	chili pepper
+e1752	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	rose hip
+e1753	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	seville orange
+e1758	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	turmeric root
+e1759	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	yellow plum
+e1760	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	red plum
+e1761	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	plum tomato
+e1762	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	white lupine bean
+e1778	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	miniature tomato
+e1782	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	white grape
+e1783	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	red grape
+e1787	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	yellow sweet corn kernel
+e1788	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	white sweet corn kernel
+e1789	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	plantain
+e1790	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	sweet corn kernel
+e1792	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	white rice
+e1797	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	cardamom seed
+e1798	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	clove (spice)
+e1799	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	dill seed
+e18	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	yogurt food product
+e1803	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cayenne pepper
+e1811	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	west indian bay leaf
+e1813	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	rosemary leaf
+e1820	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	vegetable
+e1821	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	neem leaf
+e1826	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	arnica leaf
+e1831	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	summer savory leaf
+e1838	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	acacia food product
+e1841	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	soybean sprout
+e185	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	dry bean food product
+e186	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	winged bean food product
+e1868	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	american ginseng root
+e1871	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	chinese ginseng root
+e1874	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	bok choy rosette
+e1877	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	egusi seed
+e1889	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	almond meal
+e1899	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	winter squash
+e1904	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	grape pomace
+e1916	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	amaranth flour
+e193	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	pulse food product
+e1940	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	chinese chive leaf
+e1943	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	zucchini squash (raw)
+e1951	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	manchurian pear
+e1975	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	banana
+e1990	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	blood orange
+e1994	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	golden delicious apple
+e2025	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	buckwheat seed (dried)
+e2050	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	chinese chestnut
+e2056	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	fennel seed
+e2072	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	rice
+e2076	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	guar plant food product
+e2093	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	goji berry
+e2114	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	pitaya fruit
+e2123	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	winged bean tuber
+e2140	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	greek yogurt
+e2157	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	duck egg
+e2204	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	quinoa flour
+e2205	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	coconut flour
+e2208	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	flour
+e2209	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	chestnut flour
+e2210	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	00 white wheat flour
+e2211	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	semolina flour (durum wheat)
+e2212	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	fine semolina flour (durum wheat)
+e2213	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	oat milk
+e2222	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	sesame butter
+e2223	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	queso fresco
+e223	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	fish food product
+e2251	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	chokeberry
+e2271	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	red dragon fruit
+e2296	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	red lentil
+e2301	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	bilberry
+e231	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	dairy food product
+e2357	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	tofu
+e2398	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef top round roast (boneless, raw)
+e2450	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef chuck roast (raw)
+e2500	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef flank steak (raw)
+e2510	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef ribeye steak (raw)
+e2571	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	pork belly
+e2579	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	pork loin (raw)
+e260	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	shellfish food product
+e2666	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	animal milk
+e2902	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	scallop
+e2908	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cow milk
+e292	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	abalone food product
+e2921	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	buffalo milk
+e2923	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	goat milk
+e2989	['other animal']	other animal	(np.float64(0.2065885167903036), np.float64(0.6830921394623206), np.float64(0.5808902102817125), np.float64(1.0))	piece of lamb meat
+e3052	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	sheep milk
+e3067	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	donkey milk
+e3218	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	atlantic cod material
+e3238	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	nile tilapia material
+e3275	['unclassified']	unclassified	(0.0, 0.0, 0.0)	green algae food product
+e3291	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	amaranth leaf
+e3294	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	garden cress leaf
+e3323	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	celtuce food product
+e3328	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	dandelion leaf
+e3331	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	fireweed leaf
+e3333	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	hubbard squash
+e336	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	berry juice
+e3360	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	nalta jute leaf
+e3368	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	black cumin seed
+e3385	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	yellow tomato
+e3394	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	malabar spinach leaf
+e3410	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	chia sprout
+e3448	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	coriander (whole or pieces)
+e3452	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	oregano (whole or pieces)
+e3455	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	parsley (whole or pieces)
+e3460	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	kale (whole or pieces)
+e3462	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	mint (whole or pieces)
+e3467	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	black pepper (whole or pieces)
+e3469	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	fennel (whole or pieces)
+e349	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	bluefin tuna food product
+e3494	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	long-grain white rice (uncooked)
+e3495	['unclassified']	unclassified	(0.0, 0.0, 0.0)	kelp blade (raw)
+e3506	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cheese
+e3526	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	menhaden oil
+e3557	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	grape wine
+e3573	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	coffee (liquid drink)
+e3587	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	cocoa
+e3591	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	pollock (raw)
+e3607	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	orange juice
+e3609	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	nectarine (raw)
+e3616	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	grape (raw)
+e3617	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	strawberry jam
+e3618	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	blueberry jam
+e3619	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	applesauce
+e3620	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	grape juice
+e3624	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	apple wine
+e3633	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	mustard oil
+e3650	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	cinnamon
+e3674	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	savory (ground, dried)
+e368	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	caper food product
+e3684	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	broad bean
+e3695	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	date (fruit)
+e3714	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	green olive
+e3720	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	mung bean
+e3726	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	raisin
+e3740	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	peanut (raw)
+e3741	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	pea
+e3745	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	onion ring (breaded, frozen)
+e3746	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	oat flour
+e3748	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	peanut meal
+e3753	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	cocoa butter
+e3759	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	alfalfa
+e3764	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	almond (raw)
+e3765	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	cashew nut (raw)
+e3771	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	walnut
+e3798	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	ginseng
+e3799	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	bean (raw)
+e3806	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	soybean
+e3810	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	lentil (dried)
+e3817	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	hen egg yolk (raw)
+e3826	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tomato (canned)
+e3827	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tomato
+e3828	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tomato juice
+e3830	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tomato puree
+e3832	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tomato powder
+e3854	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	yogurt (plain)
+e3855	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cow milk (concentrated)
+e3871	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	nutmeg seed (ground)
+e3879	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	apricot kernel
+e3883	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cucumber (raw)
+e3888	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	oregano leaf
+e3889	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	marjoram leaf
+e3895	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	carrot root (raw)
+e3903	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	cottonseed oil
+e3915	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	flaxseed (processed)
+e3917	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cottage cheese
+e3933	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	lemonade
+e3954	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cranberry juice
+e3975	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	broccoli floret (raw)
+e3976	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	brussels sprout (raw)
+e3978	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	spinach leaf (raw)
+e3979	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	sweet potato (raw)
+e3980	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	peach (raw)
+e3982	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	strawberry (raw)
+e3985	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	celery stalk (raw)
+e3993	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	hard cheese
+e4006	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	cottonseed
+e4013	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	butter (unsalted)
+e4033	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	brazilnut (raw)
+e4035	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	pistachio nut (raw)
+e4036	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	olive oil
+e4040	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	pineapple (raw)
+e4049	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	garlic powder
+e405	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	cinnamon food product
+e4065	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef (ground, raw)
+e4066	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cream cheese
+e4083	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	cereal grain
+e4086	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	castor bean oil
+e4089	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	apple pomace
+e41	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	pork meat food product
+e4100	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	white wheat flour (unbleached, enriched)
+e411	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	clove food product
+e4125	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	blueberry (raw)
+e4131	['other animal']	other animal	(np.float64(0.2065885167903036), np.float64(0.6830921394623206), np.float64(0.5808902102817125), np.float64(1.0))	lard
+e4132	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	lima bean
+e4135	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	great northern bean (canned)
+e4140	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	green bean (cut, raw)
+e4141	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	cranberry bean
+e4142	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	blackeyed pea (raw)
+e4149	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	lupine bean (raw)
+e415	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	cod food product
+e4176	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	soybean flour
+e4207	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	carrot juice
+e423	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	common millet food product
+e4249	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	white wheat flour
+e4250	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	whole wheat flour
+e4254	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	potato flour
+e4279	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cheddar cheese
+e4281	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	rye flour
+e4282	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	corn flour
+e4289	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	sour cream
+e4322	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	canola oil
+e4341	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	butternut (raw)
+e4346	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	butter (salted)
+e4355	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tomato paste (canned)
+e4370	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	chicory head (raw)
+e4372	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	cauliflower floret (raw)
+e4386	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	soybean meal
+e4388	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	soybean oil
+e4391	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	safflower oil
+e4394	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cantaloupe (raw)
+e441	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	cowpea vegetable food product
+e443	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cranberry food product
+e4434	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	ricotta cheese
+e4437	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	provolone cheese
+e4439	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	monterey jack cheese (pasteurized)
+e445	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	crayfish food product
+e4473	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	parmesan cheese (grated)
+e452	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	cuttlefish food product
+e4528	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	coconut milk
+e4538	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	coffee oil
+e4558	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	nut
+e460	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	dill food product
+e4608	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	catfish (raw)
+e4615	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	currant food product
+e4616	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	fuzzy kiwifruit (raw)
+e4643	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	pasteurized process cheese food
+e4645	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	red kidney bean (canned)
+e4693	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	mozzarella cheese (low-moisture, part-skim)
+e4704	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	bitter chocolate
+e4718	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	swiss cheese
+e4753	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cottage cheese (lowfat)
+e4810	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	peppermint
+e4811	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	spearmint
+e4829	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	white bread flour
+e4991	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	sorghum flour
+e5011	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	white wheat flour (all purpose)
+e5014	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	chickpea flour
+e5046	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	wheat bran
+e5059	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	hen egg yolk (frozen)
+e5068	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	black tea leaf (dry)
+e5090	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	red cabbage head (raw)
+e5091	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	linden tea (dry)
+e510	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	ginger food product
+e5115	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	carrot (frozen)
+e5139	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	hen egg white (pasteurized, frozen)
+e5160	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	hen egg white food product
+e5175	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	kale leaf (raw)
+e5182	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	sunflower seed (whole kernel, raw)
+e5183	['unclassified']	unclassified	(0.0, 0.0, 0.0)	pumpkin seed (shell off)
+e5196	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tomato (mashed, canned)
+e5197	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tomato (diced, canned)
+e5198	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	tamarillo (raw)
+e521	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	gourd food product
+e5242	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	tempeh
+e5255	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	hen egg yolk (dried)
+e5279	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	fig (dried)
+e5324	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	garlic bulb (raw)
+e5363	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	soybean milk
+e5417	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	lemon juice
+e5426	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	grains of paradise
+e548	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	hot pepper food product
+e5493	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	hen egg white (dried)
+e5550	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	citrus juice
+e5595	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	green bean pod
+e5658	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	orange juice (chilled)
+e5661	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	reconstituted orange juice (chilled)
+e569	['unclassified']	unclassified	(0.0, 0.0, 0.0)	konbu vegetable food product
+e5700	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	barley malt
+e5705	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	spice
+e5725	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	lingonberry jam
+e5739	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	romaine lettuce head (raw)
+e5740	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	lingonberry juice
+e5758	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	lime juice
+e5770	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	grapefruit juice
+e5771	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	elderberry juice
+e5776	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	rice bran
+e578	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	lettuce head food product
+e5795	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	hen egg liquid (pasteurized, frozen)
+e5803	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	yellow corn flour
+e5821	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	pasta
+e585	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	lobster food product
+e5883	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	piece of caribou meat (raw)
+e589	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	lupine bean food product
+e5916	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	pine nut kernel
+e5920	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	macadamia nut (raw)
+e5925	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	oyster mushroom (raw)
+e5929	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	wild mushroom fruitbody (raw)
+e5950	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	barley sprout
+e5974	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	nut (whole or pieces)
+e5975	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	olive oil (virgin)
+e598	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	marjoram food product
+e6001	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	beet (raw)
+e6003	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	swiss chard leaf (raw)
+e6016	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	sweet green pepper (raw)
+e6030	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	dill pickle
+e6066	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	chickpea
+e61	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	apple juice
+e610	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	mollusc food product
+e6110	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	peanut butter
+e6133	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	peanut butter (creamy)
+e6155	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	noodle
+e6204	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	idaho russet potato (raw)
+e6252	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	rolled oats
+e6257	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	raspberry (raw)
+e6279	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	olive (stuffed with pimiento)
+e6345	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	feta cheese
+e6353	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cherry wine
+e6423	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cow milk (raw)
+e6458	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	white rice flour
+e6459	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	potato starch
+e648	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	passion fruit juice
+e6500	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	green bean (canned)
+e652	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	pasteurized process cheese food product
+e6550	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	mexican tea leaf (dry)
+e6559	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	bamboo shoot (raw)
+e6599	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	atlantic salmon (raw)
+e6608	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	groper (raw)
+e6615	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	pacific cod (raw)
+e6617	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	haddock (raw)
+e6726	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	croaker (raw)
+e6741	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	blueback herring (raw)
+e6743	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	sockeye salmon (raw)
+e6758	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	australian herring (raw)
+e6779	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	kahawai (raw)
+e6879	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	striped mullet (raw)
+e6890	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	african pompano (raw)
+e6892	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	southern bluefin tuna (raw)
+e7053	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	snail shell
+e71	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	grape must
+e7196	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	humpback snapper (raw)
+e7226	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	tuna (white, solid pack, canned in water)
+e7258	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	bream (raw)
+e7266	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	pacific halibut (raw)
+e7343	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	hoki (raw)
+e7349	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	tilapia (raw)
+e7371	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	silver carp (raw)
+e7423	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	pine nut kernel (raw)
+e7435	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	poultry carcass
+e7436	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	baby carrot root (raw)
+e744	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	sage food product
+e7443	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	white grape juice
+e7446	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	white kidney bean
+e7477	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	piece of ostrich meat (raw)
+e7537	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	rutabaga (raw)
+e7547	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	yellow summer squash (raw)
+e755	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	sesame food product
+e758	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	sheep meat food product
+e7590	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	barley flour
+e761	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	shrimp food product
+e7616	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	millet seed (dried)
+e7620	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	eggplant (raw)
+e763	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	skipjack tuna food product
+e7653	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	loquat food product
+e7654	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	pinto bean
+e7688	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	orange (raw)
+e7704	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	peanut oil
+e7705	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	rhubarb stalk (raw)
+e7735	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	california valencia orange (raw)
+e7751	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	pork tenderloin (raw)
+e7753	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	pork (ground or minced)
+e7757	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	sorghum kernel
+e7759	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	buckwheat flour
+e7761	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	rice bean
+e7766	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	soybean paste
+e7772	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	filbert nut (raw)
+e7787	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	rapeseed meal
+e7788	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	coconut oil
+e7791	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	potato crisp
+e7793	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	great northern bean
+e7794	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	pink bean
+e7802	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	mushroom fruitbody (dried)
+e7807	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	licorice root
+e7815	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	rapeseed (dried)
+e7820	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	lamb's quarter leaf (raw)
+e7821	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	purslane leaf (raw)
+e7825	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	cassava flour
+e7837	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	hen egg white (raw)
+e7860	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	quinoa seed (dried)
+e7882	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	green cabbage head (raw)
+e7885	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	palm oil
+e7901	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	white wine
+e7903	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	kefir
+e7905	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	queso blanco
+e7907	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	peanut candy
+e7910	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	winged bean
+e7913	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	sesame seed
+e7938	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	sunflower seed oil
+e7945	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	coriander
+e7976	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	striped snakehead (raw)
+e7988	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	rapeseed oil
+e8017	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef frankfurter
+e8035	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	rice cereal
+e8055	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	lentil
+e806	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	thyme food product
+e8075	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	beef round roast (boneless, raw)
+e8076	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	tapioca flour
+e8100	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	blackberry wine
+e8101	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	plum wine
+e8104	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	rosé wine
+e8109	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	bilberry juice
+e811	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	tuna food product
+e8127	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cow whole milk 3.5% fat
+e8136	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	heavy cream
+e814	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	turmeric food product
+e8149	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cow buttermilk (raw)
+e8174	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	yellow nutsedge tuber (raw)
+e8177	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	almond butter
+e819	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	vanilla bean food product
+e8213	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	zucchini squash
+e8267	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	kale (frozen)
+e8271	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	hen egg (shell off, solids, dried)
+e8275	['unclassified']	unclassified	(0.0, 0.0, 0.0)	spirulina seaweed (raw)
+e83	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	flaxseed oil
+e8304	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	grain product
+e8328	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	pork sausage (oven-cooked)
+e8331	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	chicken drumstick (cooked)
+e8345	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	kidney bean (canned)
+e8381	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	almond (dry, roasted)
+e8401	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	skim milk (pasteurized, vitamin a and d fortified)
+e8402	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	lowfat cow milk (2%, fortified, pasteurized)
+e8422	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	yellow onion (raw)
+e8437	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	red grape (raw)
+e8516	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	almond oil
+e8517	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	avocado oil
+e8528	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	sweet cherry (raw)
+e8530	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	soybean flour (defatted)
+e8562	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	cavendish banana (ripe)
+e8613	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	black currant (raw)
+e8639	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	koji
+e8659	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	ham (sliced, cooked)
+e868	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	mint food product
+e8687	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	cutthroat trout (raw)
+e87	['other animal']	other animal	(np.float64(0.2065885167903036), np.float64(0.6830921394623206), np.float64(0.5808902102817125), np.float64(1.0))	vertebrate animal food product
+e8701	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	largemouth bass (raw)
+e8727	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	chicken meat (ground or minced)
+e8759	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	brussels sprout
+e8760	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	apricot juice
+e8769	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	bread product
+e8782	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	camel milk (food product)
+e8805	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	tea food product
+e8812	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	lemon
+e8813	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	orange
+e8853	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	edible pea pod (fresh)
+e8854	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	acorn squash (raw)
+e8855	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	pecan nut (raw)
+e8856	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	walnut (raw)
+e8868	['plant seed or nut']	plant seed or nut	(np.float64(0.22470775013240774), np.float64(0.6542802456224018), np.float64(0.8332104926136298), np.float64(1.0))	pastry
+e8894	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	potato
+e8901	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	adzuki bean
+e8951	['unclassified']	unclassified	(0.0, 0.0, 0.0)	nori
+e8953	['unclassified']	unclassified	(0.0, 0.0, 0.0)	wakame
+e897	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	apple
+e8979	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	peach
+e8992	['other animal']	other animal	(np.float64(0.2065885167903036), np.float64(0.6830921394623206), np.float64(0.5808902102817125), np.float64(1.0))	tallow (edible)
+e9062	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	meatloaf
+e910	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	jujube fruit (raw)
+e9114	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	pinto bean (canned)
+e9115	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	chickpea (canned)
+e9143	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	red bell pepper (raw)
+e9148	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	piece of poultry meat
+e9207	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	chicken egg
+e9211	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	chorizo
+e9277	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	anchovy
+e929	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	blueberry juice
+e9305	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	onion
+e942	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cotija cheese
+e943	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	oaxaca cheese
+e9439	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	green pea (canned)
+e9459	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	grape seed oil (edible)
+e953	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	red delicious apple
+e9559	['dairy']	dairy	(np.float64(0.8863556363832769), np.float64(0.5224152001083757), np.float64(0.1957186039283711), np.float64(1.0))	cheese food (american, grated)
+e956	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	elderflower
+e958	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	grape seed
+e960	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	pork loin
+e961	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	squash flower
+e9715	['legume']	legume	(np.float64(0.5507034492584356), np.float64(0.6523390566336771), np.float64(0.1932829737199967), np.float64(1.0))	green pea
+e9754	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	beetroot
+e9800	['mammalian meat']	mammalian meat	(np.float64(0.19585587013733535), np.float64(0.6982495089895844), np.float64(0.3432132996634462), np.float64(1.0))	bacon (whole cut or pieces)
+e9823	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	lemon oil
+e9868	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	crangon vulgaris (cooked)
+e9888	['fruit']	fruit	(np.float64(0.7136100752081747), np.float64(0.6034059076344453), np.float64(0.19428546821673415), np.float64(1.0))	olive
+e9964	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	water snail
+e9965	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	broiler chicken
+e9966	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	mussel
+e9967	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	oyster
+e9968	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	onion plant
+e9969	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	clam
+e997	['other plant']	other plant	(np.float64(0.21399208682626591), np.float64(0.6718367264295817), np.float64(0.6955592276779177), np.float64(1.0))	allspice
+e9972	['avian']	avian	(np.float64(0.9677975592919913), np.float64(0.44127456009157356), np.float64(0.5358103155058701), np.float64(1.0))	chicken
+e9978	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	golden chanterelle
+e9981	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	shiitake mushroom
+e9982	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	straw mushroom
+e9983	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	abalone mushroom
+e9993	['seafood']	seafood	(np.float64(0.5568784227218054), np.float64(0.5772422819484821), np.float64(0.9583970379515826), np.float64(1.0))	chilean abalone
+e9995	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	black morel
+e9999	['vegetable']	vegetable	(np.float64(0.9626842182576679), np.float64(0.40108881303409805), np.float64(0.785021011376729), np.float64(1.0))	morel mushroom

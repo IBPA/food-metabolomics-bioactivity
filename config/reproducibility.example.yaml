@@ -1,0 +1,62 @@
+paths:
+  reference_ri: data/ptfi_CompoundLibrary_RI_unique.csv
+  supplementary_data_1: docs/supplementary_data_1.csv
+  antioxidant_targets: data/ptfi_500_foods_antioxidant_literature_values.csv
+  foodatlas_v4: data/data_v4
+
+  # External/local inputs used in the original analysis.
+  assay_details: path/to/assay_details_uniqueAssayID.csv
+  chembl_activity_records: path/to/compound_assay_activity_table.csv
+  ptfi_discovery_concentrations: path/to/ptfi_discovery_concentrations.csv
+  ptfi_food_by_metabolite_matrix: path/to/ptfi_food_by_metabolite_matrix.csv
+  ptfi_foodatlas_features: path/to/ptfi_plus_foodatlas_matrix.csv
+  ptfi_all_features: path/to/ptfi_all_matrix.csv
+  ptfi_identified_features: path/to/ptfi_identified_without_ri_matrix.csv
+  ptfi_unidentified_ri_features: path/to/ptfi_unidentified_with_ri_matrix.csv
+  foodatlas_only_features: path/to/foodatlas_only_matrix.csv
+  pubchem_formula_candidates: path/to/pubchem_formula_candidates.csv
+  boltz_results: path/to/boltz_results
+  alphafold3_test_inputs: results/section_05/alphafold3_test_inputs
+
+ri_annotation:
+  high_threshold: 5
+  medium_threshold: 25
+  random_state: 52
+  test_size: 0.2
+  cv_splits: 5
+  save_model: gradient_boosting
+  benchmark_out: results/section_01/ri_model_benchmark.csv
+
+assay_classification:
+  provider: openai
+  openai_model: gpt-5.2
+  reasoning_effort: high
+  gemini_model: gemini-3-pro-preview
+  batch_size: 25
+  openai_stage1_out: results/section_02/openai_stage1_relevance.csv
+  openai_stage2_out: results/section_02/openai_stage2_directionality.csv
+  gemini_stage1_out: results/section_02/gemini_stage1_relevance.csv
+  gemini_stage2_out: results/section_02/gemini_stage2_directionality.csv
+  consensus_stage2_out: results/section_02/assay_stage2_consensus_openai_gemini.csv
+  expected_jaccard: 0.92
+
+bioactivity_scores:
+  concentration_unit: molar
+  aqueous_volume_l_per_100g: 0.1
+  hill_slope: 1.0
+
+prediction_model:
+  target_col: "lit_01 FRAP mmol per 100g .1"
+  test_size: 0.2
+  cv_splits: 5
+  n_bootstrap: 100
+  random_state: 52
+  grid_search_each_split: true
+  feature_set_comparison_out: results/section_04/feature_set_comparison
+
+food_clustering:
+  min_food_prevalence: 1
+  min_cluster_size: 5
+  min_samples:
+  tsne_perplexity: 30
+  random_state: 52
