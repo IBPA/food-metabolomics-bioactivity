@@ -3,11 +3,12 @@
 code for:
 
 **From metabolomics dark matter to bioactivity: A computational framework for prioritizing food-derived bioactive compounds reveals uncommon molecular patterns**
-
+<!-- 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python ≥3.10](https://img.shields.io/badge/python-%E2%89%A53.10-blue.svg)](https://www.python.org/)
-[![Code: npj Science of Food](https://img.shields.io/badge/code%20for-npj%20Sci.%20Food-1f6feb)](https://www.nature.com/npjscifood/)
+[![Code: npj Science of Food](https://img.shields.io/badge/code%20for-npj%20Sci.%20Food-1f6feb)](https://www.nature.com/npjscifood/)-->
 [![FoodAtlas v4](https://img.shields.io/badge/FoodAtlas-v4-2ea44f)](https://foodatlas.ai)
+[![PTFI v3](https://img.shields.io/badge/PTFI-v3-2ea44f)](https://foodperiodictable.org/)
 
 
 
@@ -44,7 +45,7 @@ python scripts/food_clustering.py \
 
 ### 1. RI Calibration and Annotation
 
-Benchmark the eight RI regressors:
+Benchmark the RI regressors:
 
 ```bash
 python scripts/section_01_ri_annotation.py train
@@ -84,7 +85,7 @@ python scripts/section_02_assay_classification.py \
   --stage2-out results/section_02/gemini_stage2_directionality.csv
 ```
 
-Then calculate OpenAI/Gemini Jaccard agreement and retain only identical labels:
+Then:
 
 ```bash
 python scripts/section_02_assay_agreement.py \
@@ -92,12 +93,6 @@ python scripts/section_02_assay_agreement.py \
   --gemini-stage1 results/section_02/gemini_stage1_relevance.csv \
   --openai-stage2 results/section_02/openai_stage2_directionality.csv \
   --gemini-stage2 results/section_02/gemini_stage2_directionality.csv
-```
-
-Or run the full dual-model workflow:
-
-```bash
-scripts/run_section_02_dual_model.sh path/to/assay_details_uniqueAssayID.csv
 ```
 
 Set `OPENAI_API_KEY` or `GOOGLE_API_KEY` in the environment. 
@@ -117,7 +112,7 @@ python scripts/section_03_bioactivity_scores.py \
 
 ### 4. Whole-Food Bioactivity Prediction Model
 
-Benchmark 11 regressors:
+Benchmark BPM regressors:
 
 ```bash
 python scripts/section_04_food_bioactivity_prediction.py \
@@ -141,7 +136,7 @@ python scripts/section_05_boltz2_keap1.py summarize path/to/boltz_results
 
 ## Data Notes
 
-The PTFI dataset analyzed in this study was accessed through the American Heart Association Precision Medicine Platform (https://pmp.heart.org/ptfi-data-resource), version `v3_2025_12`, under **CC-BY-NC-4.0**. PTFI raw LC-MS feature tables are not redistributed in this repository; reviewers and users with PMP access can use the per-section READMEs to wire the cleaned exports into the notebooks.
+The PTFI dataset analyzed in this study was accessed through the American Heart Association Precision Medicine Platform (https://pmp.heart.org/ptfi-data-resource), version `v3_2025_12`. PTFI raw LC-MS feature tables are not redistributed in this repository; reviewers and users with PMP access can use the per-section READMEs to wire the cleaned exports into the notebooks.
 
 External resources used in the pipeline:
 
@@ -171,10 +166,6 @@ External resources used in the pipeline:
 ```
 
 
-
-## Acknowledgments
-
-We would like to thank the members of the Tagkopoulos lab for helpful discussions and comments, and **The Periodic Table of Food Initiative (PTFI)** for the provision of the data on 322 foods. This work was supported by the **USDA-NIFA AI Institute for Next Generation Food Systems (AIFS)** (USDA-NIFA award number 2020-67021-32855) and a grant from **The Rockefeller Foundation**.
 
 ## License
 

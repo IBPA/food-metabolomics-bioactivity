@@ -10,7 +10,7 @@ env/
 !.env.example
 
 # Generated outputs
-results/*
+results
 !results/README.md
 *.joblib
 *.pkl
